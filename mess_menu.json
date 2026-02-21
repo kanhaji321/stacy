@@ -1,0 +1,57 @@
+{
+  "hostel_name": "R N Tagore Hostel",
+  "effective_date": "2026-01-15",
+  "meal_timings": {
+    "breakfast": {"start": "07:45", "end": "09:15"},
+    "lunch":     {"start": "12:30", "end": "14:00"},
+    "snacks":    {"start": "17:15", "end": "18:15"},
+    "dinner":    {"start": "19:45", "end": "21:15"}
+  },
+  "daily_items": {
+    "breakfast": "Sprouts (Daily)"
+  },
+  "menu": {
+    "Monday": {
+      "breakfast": "Paneer & Matar Mix Paratha / Gobhi Paratha + Tea + Tomato Chutney + Achar",
+      "lunch": "Aloo Soyabean + Dal Makhani + Rice + Roti (Missi & Normal) + Bathua Raita",
+      "snacks": "Toast (4pc) + Tea",
+      "dinner": "Chole + Jeera Rice + Roti + Gajar Halwa"
+    },
+    "Tuesday": {
+      "breakfast": "Poha + Jalebi + Milk + Coffee Powder + Ketchup + Banana",
+      "lunch": "Aloo Gobhi (Dry) + Arhar Dal + Rice + Roti",
+      "snacks": "Chola Samosa (2pc) + Meethi Chutney + Tea",
+      "dinner": "Aloo Methi (Dry) / Aloo Palak (Dry) + Chana Dal + Rice + Roti + Achar"
+    },
+    "Wednesday": {
+      "breakfast": "Aloo Paratha + Tea + Ketchup + Achar",
+      "lunch": "Roti + Arhar Dal + Aloo Kala Chana Sabji (Gravy) + Rice",
+      "snacks": "Fries / Cutlet + Ketchup + Tea",
+      "dinner": "Methi Puri + Aloo Matar Tamatar Sabji + Rice + Kheer + Roti"
+    },
+    "Thursday": {
+      "breakfast": "Aloo-Pyaj Kachori + Hari Chutney + Milk + Coffee Powder",
+      "lunch": "Kadhi + Aloo Jeera + Rice + Roti",
+      "snacks": "Chura Fry + Tea",
+      "dinner": "Matar Paneer / Matar Mushroom + Jeera Rice + Roti + Gulab Jamun"
+    },
+    "Friday": {
+      "breakfast": "Methi Paratha + Tea + Achar + Tomato Chutney",
+      "lunch": "Rajma + Mix Veg (Fry) + Rice + Roti + Boondi Raita",
+      "snacks": "Maggi / Macaroni + Ketchup + Tea",
+      "dinner": "Aloo Shimla Mirch (Dry) + Chana Dal + Rice + Roti"
+    },
+    "Saturday": {
+      "breakfast": "Fried Idli + Plain Idli + Sambar + Nariyal Chutney + Tea + Banana",
+      "lunch": "Shahi Dum Aloo / Palak Paneer + Mix Dal + Jeera Rice + Roti",
+      "snacks": null,
+      "dinner": "Veg Biryani + Raita + Green Chutney + Papad + Achar + Boondi Raita OR Aloo Tamatar Gravy Sabji + Veg Fried Rice (Onion, Peas, Carrot) + Raita + Achar"
+    },
+    "Sunday": {
+      "breakfast": "Cornflakes + Aloo Sandwich + Milk + Ketchup + Coffee Powder + Banana OR Upma + Milk + Coffee Powder + Banana",
+      "lunch": "Chole Bhature + Dahi Vada + Meethi Chutney + Achar + Rice",
+      "snacks": "Chowmein + Ketchup + Tea",
+      "dinner": "Sattu Paratha-Chokha + Arhar Dal Fry + Rice + Achar OR Chinese Fried Rice + Manchurian (Gravy)"
+    }
+  }
+}

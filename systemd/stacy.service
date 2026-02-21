@@ -1,0 +1,19 @@
+[Unit]
+Description=Stacy Voice Assistant
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/stacyX11/stacy-clean
+ExecStart=%h/stacyX11/stacy-clean/run.sh
+Restart=on-failure
+RestartSec=5
+Environment=DISPLAY=:1
+Environment=XAUTHORITY=%h/.Xauthority
+Environment=PULSE_SERVER=unix:/run/user/%U/pulse/native
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%U/bus
+Environment=XDG_RUNTIME_DIR=/run/user/%U
+
+[Install]
+WantedBy=graphical-session.target

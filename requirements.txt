@@ -1,0 +1,12 @@
+google-genai
+python-dotenv
+pvrecorder
+pvporcupine
+langchain-core
+langgraph
+ddgs
+requests
+beautifulsoup4
+thefuzz
+noisereduce
+numpy

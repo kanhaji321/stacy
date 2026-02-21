@@ -1,0 +1,40 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ── Virtual Environment ──────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+*.log.*
+stacy.log*
+
+# ── Runtime / State ──────────────────────────────────────
+*.pid
+*.sock
+
+# ── Picovoice Wake Word Model (binary, user-specific) ───
+*.ppn
+
+# ── Sounds (optional: remove if you want to track them) ─
+# sounds/
+
+# ── IDE / Editor ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS junk ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
